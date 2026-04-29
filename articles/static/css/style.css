@@ -1,0 +1,12 @@
+h1 {
+    color: #330588;
+    text-align: center;
+}
+
+#clickButton {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #007BFF;
+    color: white;
+    font-weight: bold;
+}
